@@ -13,7 +13,7 @@
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/tu-usuario/TaskApp.git
+git clone https://github.com/BautiLuciani/TaskApp.git
 cd TaskApp
 ```
 
@@ -85,7 +85,7 @@ TaskApp/
 
 - Lee el [README.md](README.md) para más información
 - Revisa [CONTRIBUTING.md](CONTRIBUTING.md) si quieres contribuir
-- Abre un [issue](https://github.com/tu-usuario/TaskApp/issues) si encuentras un problema
+- Abre un [issue](https://github.com/BautiLuciani/TaskApp/issues) si encuentras un problema
 
 ---
 

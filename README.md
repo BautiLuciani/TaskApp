@@ -93,7 +93,7 @@ Este proyecto está bajo la Licencia MIT. Ver archivo [LICENSE](LICENSE) para m�
 
 ## 👤 Autor
 
-Tu Nombre - [@tu_usuario](https://github.com/tu_usuario)
+Bautista Luciani - [@BautiLuciani](https://github.com/BautiLuciani)
 
 ## 🤝 Contribuciones
 

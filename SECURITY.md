@@ -4,7 +4,7 @@
 
 Si descubres una vulnerabilidad de seguridad en TaskApp, **por favor no la reportes públicamente en GitHub Issues**.
 
-En su lugar, envía un email a [tu-email@ejemplo.com] con:
+En su lugar, envía un email a [bautiluciani@hotmail.com] con:
 - Descripción de la vulnerabilidad
 - Pasos para reproducirla
 - Posible impacto
