@@ -1,0 +1,20 @@
+{
+  "extends": ["config:base"],
+  "schedule": ["before 3am on Monday"],
+  "semanticCommits": "enabled",
+  "commitMessagePrefix": "chore(deps):",
+  "ignoreDeps": [],
+  "groupName": "all dependencies",
+  "groupSlug": "all-deps",
+  "packageRules": [
+    {
+      "description": "Disable automerge by default",
+      "automerge": false
+    },
+    {
+      "description": "Use semantic commits for all bumps",
+      "semanticCommitType": "chore",
+      "semanticCommitScope": "deps"
+    }
+  ]
+}
